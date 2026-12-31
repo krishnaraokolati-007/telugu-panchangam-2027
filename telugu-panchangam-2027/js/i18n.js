@@ -1,0 +1,245 @@
+/* =========================================================
+   తెలుగు పంచాంగం 2027 — Multi-language UI strings
+   Default: తెలుగు (te) | Supported: te, en, hi
+   ========================================================= */
+(function (global) {
+  'use strict';
+
+  const STRINGS = {
+    te: {
+      appName: 'తెలుగు పంచాంగం 2027',
+      appSubtitle: 'మన సంప్రదాయం – మన సంస్కృతి – మన పంచాంగం',
+      tagline: 'మన పంచాంగం – మన సంప్రదాయం – మన ఆధ్యాత్మిక ప్రయాణం',
+      navHome: 'హోమ్',
+      navCalendar: 'క్యాలెండర్',
+      navMuhurtham: 'ముహూర్తం',
+      navRashi: 'రాశి ఫలాలు',
+      navSpiritual: 'ఆధ్యాత్మికం',
+      searchPlaceholder: 'తేదీ, పండుగ, స్తోత్రం, ఆలయం, రాశి వెతకండి...',
+      todayPanchangam: 'నేటి పంచాంగం',
+      tithi: 'తిథి',
+      nakshatram: 'నక్షత్రం',
+      yogam: 'యోగం',
+      karanam: 'కరణం',
+      paksham: 'పక్షం',
+      masam: 'మాసం',
+      samvatsaram: 'సంవత్సరం',
+      sunrise: 'సూర్యోదయం',
+      sunset: 'సూర్యాస్తమయం',
+      moonrise: 'చంద్రోదయం',
+      moonset: 'చంద్రాస్తమయం',
+      rahukalam: 'రాహుకాలం',
+      yamagandam: 'యమగండం',
+      gulika: 'గుళిక కాలం',
+      durmuhurtham: 'దుర్ముహూర్తం',
+      varjyam: 'వర్జ్యం',
+      abhijit: 'అభిజిత్ ముహూర్తం',
+      amrita: 'అమృత కాలం',
+      chandrashtamam: 'చంద్రాష్టమం',
+      moonRashi: 'చంద్ర రాశి',
+      sunRashi: 'సూర్య రాశి',
+      lagna: 'ఉదయ లగ్నం',
+      until: 'వరకు',
+      upcomingFestivals: 'రాబోయే పండుగలు',
+      upcomingMuhurthams: 'శుభ ముహూర్తాలు',
+      dailyThought: 'నేటి ఆధ్యాత్మిక సూక్తి',
+      todaysObservance: 'నేటి విశేషం',
+      specialPuja: 'నేటి విశేష పూజ',
+      quickStotras: 'స్తోత్రాలు',
+      dailyQuiz: 'నేటి ప్రశ్నావళి',
+      viewAll: 'అన్నీ చూడండి',
+      bookmarks: 'సేవ్ చేసినవి',
+      shareWhatsApp: 'వాట్సాప్‌లో షేర్',
+      location: 'ప్రాంతం',
+      menu: 'మెనూ',
+      close: 'మూసివేయి',
+      darkMode: 'డార్క్ మోడ్',
+      lightMode: 'లైట్ మోడ్',
+      calcMethod: 'గణన పద్ధతి: దృక్ పద్ధతి (లాహిరి చిత్త్రపక్ష అయనాంశం) • అమాంత మాసం',
+      disclaimerShort: 'గమనిక: ప్రాంతం, సూర్యోదయ సమయం మరియు సంప్రదాయం (స్మార్త / వైష్ణవ) ఆధారంగా తిథి, పండుగ మరియు ముహూర్త సమయాల్లో స్వల్ప తేడాలు ఉండవచ్చు.',
+      menuSections: {
+        festivals: '2027 పండుగలు & విశేష దినాలు',
+        grahanalu: 'గ్రహణాలు 2027 (సూర్య/చంద్ర)',
+        astroTools: 'దైనందిన జ్యోతిష్యం & జాతకం',
+        dosDonts: 'చేయవలసినవి – చేయకూడనివి',
+        learning: 'మన పంచాంగం – నేర్చుకుందాం',
+        stotras: 'స్తోత్రాలు & మంత్రాలు',
+        puja: 'పూజా విధానం',
+        vratamulu: 'వ్రతములు & నియమాలు',
+        pilgrimage: 'పవిత్ర యాత్రలు (ఆలయాలు)',
+        sadhana: 'సాధన & జపమాల',
+        faq: 'సందేహాలు – సమాధానాలు',
+        quiz: 'ఆధ్యాత్మిక ప్రశ్నావళి (క్విజ్)',
+        reminders: 'నోటిఫికేషన్లు & రిమైండర్లు',
+        bookmarks: 'బుక్‌మార్క్‌లు & చరిత్ర',
+        sources: 'సూత్రాలు & మూలాల వివరాలు',
+        admin: 'అడ్మిన్ ప్యానెల్ (CMS)'
+      }
+    },
+    en: {
+      appName: 'Telugu Panchangam 2027',
+      appSubtitle: 'Our Tradition – Our Culture – Our Panchangam',
+      tagline: 'Our Panchangam – Our Tradition – Our Spiritual Journey',
+      navHome: 'Home',
+      navCalendar: 'Calendar',
+      navMuhurtham: 'Muhurtham',
+      navRashi: 'Rashi Phalalu',
+      navSpiritual: 'Spiritual',
+      searchPlaceholder: 'Search date, festival, stotra, temple, rashi...',
+      todayPanchangam: "Today's Panchangam",
+      tithi: 'Tithi',
+      nakshatram: 'Nakshatram',
+      yogam: 'Yogam',
+      karanam: 'Karanam',
+      paksham: 'Paksham',
+      masam: 'Telugu Month',
+      samvatsaram: 'Telugu Year',
+      sunrise: 'Sunrise',
+      sunset: 'Sunset',
+      moonrise: 'Moonrise',
+      moonset: 'Moonset',
+      rahukalam: 'Rahukalam',
+      yamagandam: 'Yamagandam',
+      gulika: 'Gulika Kalam',
+      durmuhurtham: 'Durmuhurtham',
+      varjyam: 'Varjyam',
+      abhijit: 'Abhijit Muhurtham',
+      amrita: 'Amrita Kalam',
+      chandrashtamam: 'Chandrashtamam',
+      moonRashi: 'Moon Rashi',
+      sunRashi: 'Sun Rashi',
+      lagna: 'Sunrise Lagna',
+      until: 'until',
+      upcomingFestivals: 'Upcoming Festivals',
+      upcomingMuhurthams: 'Upcoming Muhurthams',
+      dailyThought: 'Daily Devotional Thought',
+      todaysObservance: "Today's Observance",
+      specialPuja: 'Special Puja of the Day',
+      quickStotras: 'Stotras & Mantras',
+      dailyQuiz: 'Daily Quiz',
+      viewAll: 'View All',
+      bookmarks: 'Bookmarks',
+      shareWhatsApp: 'Share on WhatsApp',
+      location: 'Location',
+      menu: 'Menu',
+      close: 'Close',
+      darkMode: 'Dark Mode',
+      lightMode: 'Light Mode',
+      calcMethod: 'Method: Drik-style (Lahiri Chitrapaksha Ayanamsha) • Amanta System',
+      disclaimerShort: 'Note: Tithi, festival, and muhurtham timings may vary slightly by location, sunrise, and tradition (Smarta / Vaishnava).',
+      menuSections: {
+        festivals: '2027 Festivals & Special Days',
+        grahanalu: 'Eclipses 2027 (Solar/Lunar)',
+        astroTools: 'Daily Astrology & Horoscope',
+        dosDonts: "Do's & Don'ts Guide",
+        learning: 'Panchangam Learning Centre',
+        stotras: 'Stotras & Mantras',
+        puja: 'Puja Vidhanam (Procedures)',
+        vratamulu: 'Vratams & Fasting Rules',
+        pilgrimage: 'Pilgrimage & Temples',
+        sadhana: 'Daily Sadhana & Japa',
+        faq: 'Doubts & Answers (FAQ)',
+        quiz: 'Spiritual Knowledge Quiz',
+        reminders: 'Notifications & Reminders',
+        bookmarks: 'Bookmarks & History',
+        sources: 'Sources & Methodology',
+        admin: 'Admin Panel (CMS)'
+      }
+    },
+    hi: {
+      appName: 'तेलुगु पंचांगम 2027',
+      appSubtitle: 'हमारी परंपरा – हमारी संस्कृति – हमारा पंचांग',
+      tagline: 'हमारा पंचांग – हमारी परंपरा – हमारी आध्यात्मिक यात्रा',
+      navHome: 'होम',
+      navCalendar: 'कैलेंडर',
+      navMuhurtham: 'मुहूर्त',
+      navRashi: 'राशिफल',
+      navSpiritual: 'आध्यात्मिक',
+      searchPlaceholder: 'तिथि, त्यौहार, स्तोत्र, मंदिर, राशि खोजें...',
+      todayPanchangam: 'आज का पंचांग',
+      tithi: 'तिथि',
+      nakshatram: 'नक्षत्र',
+      yogam: 'योग',
+      karanam: 'करण',
+      paksham: 'पक्ष',
+      masam: 'मास',
+      samvatsaram: 'संवत्सर',
+      sunrise: 'सूर्योदय',
+      sunset: 'सूर्यास्त',
+      moonrise: 'चंद्रोदय',
+      moonset: 'चंद्रास्त',
+      rahukalam: 'राहुकाल',
+      yamagandam: 'यमगंड',
+      gulika: 'गुलिक काल',
+      durmuhurtham: 'दुर्मुहूर्त',
+      varjyam: 'वर्ज्यम',
+      abhijit: 'अभिजित मुहूर्त',
+      amrita: 'अमृत काल',
+      chandrashtamam: 'चंद्राष्टम',
+      moonRashi: 'चंद्र राशि',
+      sunRashi: 'सूर्य राशि',
+      lagna: 'उदय लग्न',
+      until: 'तक',
+      upcomingFestivals: 'आगामी त्यौहार',
+      upcomingMuhurthams: 'शुभ मुहूर्त',
+      dailyThought: 'आज का आध्यात्मिक विचार',
+      todaysObservance: 'आज का विशेष',
+      specialPuja: 'आज की विशेष पूजा',
+      quickStotras: 'स्तोत्र एवं मंत्र',
+      dailyQuiz: 'दैनिक प्रश्नोत्तरी',
+      viewAll: 'सभी देखें',
+      bookmarks: 'सहेजे गए',
+      shareWhatsApp: 'व्हाट्सएप पर शेयर करें',
+      location: 'स्थान',
+      menu: 'मेनू',
+      close: 'बंद करें',
+      darkMode: 'डार्क मोड',
+      lightMode: 'लाइट मोड',
+      calcMethod: 'गणना पद्धति: दृक (लाहिड़ी अयनांश) • अमांत मास',
+      disclaimerShort: 'नोट: स्थान, सूर्योदय एवं परंपरा (स्मार्त/वैष्णव) के अनुसार तिथि एवं त्यौहारों के समय में थोड़ा अंतर हो सकता है।',
+      menuSections: {
+        festivals: '2027 त्यौहार एवं विशेष दिन',
+        grahanalu: 'ग्रहण 2027 (सूर्य/चंद्र)',
+        astroTools: 'दैनिक ज्योतिष एवं कुंडली',
+        dosDonts: 'करने योग्य – वर्जित कार्य',
+        learning: 'पंचांग शिक्षण केंद्र',
+        stotras: 'स्तोत्र और मंत्र',
+        puja: 'पूजा विधान',
+        vratamulu: 'व्रत एवं नियम',
+        pilgrimage: 'तीर्थ यात्राएं (मंदिर)',
+        sadhana: 'दैनिक साधना एवं जप',
+        faq: 'शंका समाधान (FAQ)',
+        quiz: 'आध्यात्मिक प्रश्नोत्तरी',
+        reminders: 'सूचनाएं एवं रिमाइंडर',
+        bookmarks: 'बुकमार्क एवं इतिहास',
+        sources: 'स्रोत एवं पद्धति',
+        admin: 'एडमिन पैनल (CMS)'
+      }
+    }
+  };
+
+  function getLang() {
+    try { return localStorage.getItem('tp2027_lang') || 'te'; } catch (e) { return 'te'; }
+  }
+  function setLang(lang) {
+    if (!STRINGS[lang]) return;
+    try { localStorage.setItem('tp2027_lang', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+  }
+  function t(path) {
+    const lang = getLang();
+    const parts = path.split('.');
+    let cur = STRINGS[lang] || STRINGS.te;
+    for (const p of parts) {
+      if (cur && cur[p] !== undefined) cur = cur[p];
+      else {
+        let fb = STRINGS.te;
+        for (const p2 of parts) fb = fb && fb[p2] !== undefined ? fb[p2] : path;
+        return fb;
+      }
+    }
+    return cur;
+  }
+
+  global.I18N = { STRINGS, getLang, setLang, t };
+})(window);
