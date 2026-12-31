@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>తెలుగు పంచాంగం 2027 — మన సంప్రదాయం – మన సంస్కృతి</title>
+  <meta name="description" content="తెలుగు పంచాంగం 2027 — దృక్ పద్ధతి ఖగోళ గణన, పూర్తి 2027 క్యాలెండర్, పండుగలు, ముహూర్తాలు, గ్రహణాలు, 12 రాశి ఫలాలు, స్తోత్రాలు, పూజా విధానం, ఆలయాలు మరియు ఆధ్యాత్మిక ప్రశ్నావళి." />
+  <meta name="theme-color" content="#6e1717" />
+  <link rel="icon" type="image/svg+xml" href="assets/app-icon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Serif+Telugu:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a href="#/" class="brand">
+        <img src="assets/app-icon.svg" alt="తెలుగు పంచాంగం 2027" class="brand-icon" />
+        <div class="brand-text">
+          <div class="brand-title" data-i18n="appName">తెలుగు పంచాంగం 2027</div>
+          <div class="brand-sub" data-i18n="appSubtitle">మన సంప్రదాయం – మన సంస్కృతి – మన పంచాంగం</div>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#/" data-nav="home" data-i18n="navHome">హోమ్</a>
+        <a href="#/calendar" data-nav="calendar" data-i18n="navCalendar">క్యాలెండర్</a>
+        <a href="#/muhurtham" data-nav="muhurtham" data-i18n="navMuhurtham">ముహూర్తం</a>
+        <a href="#/rashi" data-nav="rashi" data-i18n="navRashi">రాశి ఫలాలు</a>
+        <a href="#/spiritual" data-nav="spiritual" data-i18n="navSpiritual">ఆధ్యాత్మికం</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="loc-chip" id="loc-btn" title="ప్రాంతం మార్చండి">📍 <span id="loc-chip-label">విజయనగరం</span></button>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="te">తెలుగు</option>
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+        <button class="icon-btn" id="search-btn" title="శోధన" aria-label="Search">🔍</button>
+        <button class="icon-btn" id="theme-toggle" title="డార్క్ / లైట్ మోడ్" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn" id="menu-btn" title="మెనూ" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-root" class="app-main"></main>
+
+  <footer class="app-footer">
+    <div class="tag-gold" data-i18n="tagline">మన పంచాంగం – మన సంప్రదాయం – మన ఆధ్యాత్మిక ప్రయాణం</div>
+    <div>తెలుగు పంచాంగం 2027 • శ్రీ ప్లవంగ నామ సంవత్సరం (ఏప్రిల్ 7, 2027 నుండి) • దృక్ పద్ధతి (లాహిరి అయనాంశం)</div>
+    <div style="margin-top:8px; display:flex; justify-content:center; flex-wrap:wrap; gap:12px;">
+      <a href="#/sources">మూలాలు & గణన పద్ధతి</a>
+      <a href="#/faq">సందేహాలు</a>
+      <a href="#/reminders">రిమైండర్లు</a>
+      <a href="#/admin">అడ్మిన్ CMS</a>
+    </div>
+    <div class="footer-credit">
+      <div class="footer-credit-label">Designed by</div>
+      <div class="footer-credit-name">Dr K Krrishna Rao, PGT Physics</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar (5 Tabs) -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <a href="#/" class="bnav-item" data-nav="home">
+      <span class="bnav-ico">🏠</span>
+      <span data-i18n="navHome">హోమ్</span>
+    </a>
+    <a href="#/calendar" class="bnav-item" data-nav="calendar">
+      <span class="bnav-ico">📅</span>
+      <span data-i18n="navCalendar">క్యాలెండర్</span>
+    </a>
+    <a href="#/muhurtham" class="bnav-item" data-nav="muhurtham">
+      <span class="bnav-ico">💍</span>
+      <span data-i18n="navMuhurtham">ముహూర్తం</span>
+    </a>
+    <a href="#/rashi" class="bnav-item" data-nav="rashi">
+      <span class="bnav-ico">♈</span>
+      <span data-i18n="navRashi">రాశి ఫలాలు</span>
+    </a>
+    <a href="#/spiritual" class="bnav-item" data-nav="spiritual">
+      <span class="bnav-ico">🕉️</span>
+      <span data-i18n="navSpiritual">ఆధ్యాత్మికం</span>
+    </a>
+  </nav>
+
+  <!-- Slide-out Menu Drawer -->
+  <div id="drawer-backdrop" class="overlay" style="z-index:205;"></div>
+  <aside id="menu-drawer" class="drawer" aria-label="More Sections">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; padding-bottom:10px; border-bottom:1px solid var(--border);">
+      <strong style="font-family:var(--font-display); color:var(--maroon); font-size:1.1rem;">🕉️ అన్ని విభాగాలు</strong>
+      <button class="btn btn-sm btn-outline" id="drawer-close">✕</button>
+    </div>
+    <div style="display:flex; gap:6px; margin-bottom:10px;">
+      <button class="btn btn-sm btn-outline" id="font-dec" style="flex:1;">A− చిన్న అక్షరాలు</button>
+      <button class="btn btn-sm btn-outline" id="font-inc" style="flex:1;">A+ పెద్ద అక్షరాలు</button>
+    </div>
+    <div id="drawer-links"></div>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div id="search-overlay" class="overlay">
+    <div class="modal">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong style="font-size:1.05rem;">🔍 గ్లోబల్ శోధన</strong>
+        <button class="btn btn-sm btn-outline" id="search-close">✕</button>
+      </div>
+      <input type="search" id="global-search-inp" class="input" placeholder="తేదీ, పండుగ, స్తోత్రం, పూజ, ఆలయం, రాశి..." style="margin-bottom:12px;" />
+      <div id="global-search-results"></div>
+    </div>
+  </div>
+
+  <!-- Location Selector Modal -->
+  <div id="loc-overlay" class="overlay">
+    <div class="modal">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong style="font-size:1.05rem;">📍 ప్రాంతం ఎంచుకోండి (సూర్యోదయ/పంచాంగ గణన కోసం)</strong>
+        <button class="btn btn-sm btn-outline" id="loc-close">✕</button>
+      </div>
+      <div class="form-row">
+        <label class="field-label">ప్రధాన నగరాలు (IST +05:30)</label>
+        <select id="loc-select-modal" class="select"></select>
+      </div>
+      <button class="btn" id="loc-save" style="margin-bottom:14px;">ఈ ప్రాంతాన్ని ఎంచుకోండి</button>
+      <div style="border-top:1px dashed var(--border); padding-top:12px;">
+        <div class="field-label">లేదా మీ స్వంత అక్షాంశం / రేఖాంశం ఇవ్వండి:</div>
+        <div class="grid-3">
+          <input class="input" id="cl-name" placeholder="నగరం పేరు" />
+          <input class="input" id="cl-lat" type="number" step="0.0001" placeholder="Lat (ఉదా: 18.1067)" />
+          <input class="input" id="cl-lon" type="number" step="0.0001" placeholder="Lon (ఉదా: 83.3956)" />
+        </div>
+        <button class="btn btn-sm btn-outline" id="loc-custom-save" style="margin-top:8px;">కస్టమ్ ప్రాంతం సేవ్ చేయండి</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/astro-engine.js"></script>
+  <script defer src="js/data-calendar.js"></script>
+  <script defer src="js/data-astro.js"></script>
+  <script defer src="js/data-spiritual.js"></script>
+  <script defer src="js/views-main.js"></script>
+  <script defer src="js/views-astro.js"></script>
+  <script defer src="js/views-spiritual.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

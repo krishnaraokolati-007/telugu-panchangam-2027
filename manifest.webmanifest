@@ -1,0 +1,17 @@
+{
+  "name": "తెలుగు పంచాంగం 2027",
+  "short_name": "పంచాంగం 2027",
+  "description": "మన సంప్రదాయం – మన సంస్కృతి – మన పంచాంగం. పూర్తి 2027 తెలుగు క్యాలెండర్, పండుగలు, ముహూర్తాలు, గ్రహణాలు, రాశి ఫలాలు, స్తోత్రాలు, పూజలు మరియు ఆధ్యాత్మిక జ్ఞానం.",
+  "start_url": "./index.html#/",
+  "display": "standalone",
+  "background_color": "#fff8ee",
+  "theme_color": "#6e1717",
+  "icons": [
+    {
+      "src": "assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
